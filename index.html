@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<!-- saved from url=(0041)https://daralkhatatcatalogue.netlify.app/ -->
+<html lang="en" dir="ltr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=6ab95640-a912-4bd3-bf51-8bde2291bfca
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decorative calligraphy Paper catalogue</title>
+<style>
+:root{--bg:#f3efe6;--card:#fbf8f1;--ink:#1d2b3a;--mute:#6b7280;--line:#d8d0bd;--accent:#1f4e79;--gold:#b8892b;--bad:#9b2c2c;--ok:#2f6b3f}
+@media (prefers-color-scheme:dark){:root{--bg:#141a22;--card:#1c242f;--ink:#e8e4d8;--mute:#98a2b0;--line:#33404f;--accent:#7fb0e0;--gold:#d9ab4a;--bad:#e08a8a;--ok:#86c496}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Georgia,"Times New Roman","Segoe UI",Tahoma,sans-serif;padding:20px}
+h1{font-size:28px;margin:0 0 2px}
+h2{font-size:19px;margin:28px 0 8px}
+.sub{color:var(--mute);margin:0 0 16px}
+.wrap{max-width:1100px;margin:auto}
+.top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.brand{display:flex;align-items:flex-start;gap:14px;min-width:0;margin-bottom:16px}
+.brand .sub{margin:0}
+.logo{height:66px;width:auto;flex:none;display:block;object-fit:contain}
+@media (prefers-color-scheme:dark){.logo{filter:invert(1) brightness(1.05)}}
+@media (max-width:520px){.logo{height:52px}.brand{gap:10px}}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:860px}
+th,td{border:1px solid var(--line);padding:8px;vertical-align:middle;text-align:start}
+th{background:color-mix(in srgb,var(--gold) 18%,var(--card));font-weight:600;white-space:nowrap}
+input,select,textarea,button{font:inherit;color:inherit}
+input,select,textarea{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:4px 6px}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.pic{width:120px;aspect-ratio:297/210;height:auto;object-fit:contain;border:1px solid var(--line);border-radius:4px;display:block;background:var(--bg)}
+.pic.has{cursor:zoom-in}
+.pic.has:hover{border-color:var(--accent)}
+tr.unavail td:not(.out){color:var(--mute);background:color-mix(in srgb,var(--line) 40%,var(--card))}
+tr.unavail .pic{filter:grayscale(1);opacity:.55}
+.ci.unavail{opacity:.5}
+.ci.unavail .cthumb{filter:grayscale(1)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.pcard .pic{width:100%;border:0;border-radius:0;border-bottom:1px solid var(--line)}
+.pbody{padding:10px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pbody h3{margin:0;font-size:16px;line-height:1.3}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:13px}
+.meta span{color:var(--mute)}.meta b{font-weight:600}
+.pcard .buy{flex-direction:column;align-items:stretch;margin-top:auto}
+.pcard .buy input{width:100%}
+.pcard.unavail{background:color-mix(in srgb,var(--line) 40%,var(--card))}
+.pcard.unavail .pic{filter:grayscale(1);opacity:.55}
+.pcard.unavail .pbody{color:var(--mute)}
+.slide{position:relative;display:block}
+td .slide{width:120px}
+.slide .ov{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .9s ease-in-out;pointer-events:none;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+.pcard .slide .ov{border:0;border-radius:0;border-bottom:1px solid var(--line)}
+.slide .ov.show{opacity:1}
+.pcard.unavail .slide,tr.unavail .slide{opacity:.55}
+.pcard.unavail .slide .pic,tr.unavail .slide .pic{opacity:1}
+.pcard.unavail .slide .ov,tr.unavail .slide .ov{filter:grayscale(1)}
+@media (prefers-reduced-motion:reduce){.slide .ov,#lb img{transition:none}}
+.views{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.filters .nogrp{flex-direction:row;align-items:center;gap:6px;white-space:nowrap;cursor:pointer;margin-inline-start:6px;user-select:none}
+.nogrp input{margin:0;width:16px;height:16px;accent-color:var(--accent);cursor:pointer}
+.pager{display:flex;gap:6px;align-items:center;justify-content:center;flex-wrap:wrap;margin:16px 0}
+.pager .dots{color:var(--mute);padding:0 4px}
+.pager label{margin-inline-start:12px;font-size:13px;color:var(--mute)}
+.pager button:disabled{opacity:.4;cursor:not-allowed}
+button.ghost.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media (prefers-color-scheme:dark){button.ghost.on{color:#10161d}}
+@page{size:A4 portrait;margin:12mm}
+@media print{
+  :root{--bg:#fff;--card:#fff;--ink:#000;--mute:#444;--line:#999}
+  body{background:#fff;padding:0}
+  .logo{filter:none !important}
+  .filters,.buy,#tbl,.order,.pager,.top label,h2[data-t="cart"]{display:none !important}
+  #cards{display:grid !important;grid-template-columns:repeat(2,1fr)}
+  .pcard{break-inside:avoid}
+}
+button{background:var(--accent);color:#fff;border:0;border-radius:4px;padding:6px 12px;cursor:pointer}
+@media (prefers-color-scheme:dark){button{color:#10161d}}
+button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.buy{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.buy input{width:64px}
+.in{color:var(--ok)}.low{color:var(--gold)}.out{color:var(--bad)}
+.filters{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin:0 0 10px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:6px}
+.filters label{display:flex;flex-direction:column;font-size:13px;color:var(--mute);gap:2px}
+.filters select{min-width:130px;font-size:15px;color:var(--ink)}
+.count{color:var(--mute);margin-inline-start:auto;font-size:13px;white-space:nowrap;min-width:16em;text-align:end}
+.order{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px dashed var(--line);align-items:center}
+.empty{color:var(--mute)}
+.ci{display:flex;gap:10px;align-items:center}
+.cthumb{width:70px;aspect-ratio:297/210;height:auto;object-fit:contain;border:1px solid var(--line);border-radius:4px;background:var(--bg);flex:none}
+textarea{width:100%;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;min-height:90px;word-break:break-all;direction:ltr;text-align:left}
+.bar{display:flex;gap:8px;margin:10px 0 8px;flex-wrap:wrap;align-items:center}
+#lb{position:fixed;inset:0;background:rgba(10,14,20,.88);display:none;align-items:center;justify-content:center;flex-direction:column;gap:10px;z-index:10;padding:20px;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{width:auto;height:auto;max-width:min(96vw,1100px);max-height:80vh;object-fit:contain;border-radius:4px;background:#fff;transition:opacity .25s ease}
+#lb img.fade{opacity:0}
+#lb span{color:#e8e4d8}
+#lb a{color:#9fc6ef}
+#lb #lbCount{font-size:13px;color:#b9c2cf;min-height:1.4em}
+#lb .lbnav{position:fixed;top:50%;transform:translateY(-50%);width:46px;height:46px;padding:0;border-radius:50%;background:rgba(10,14,20,.55);color:#fff;border:1px solid rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s}
+#lb .lbnav:hover{background:rgba(10,14,20,.85)}
+#lb .lbnav.prev{inset-inline-start:max(8px,1.5vw)}
+#lb .lbnav.next{inset-inline-end:max(8px,1.5vw)}
+html[dir=rtl] #lb .lbnav svg{transform:scaleX(-1)}
+#lb.single .lbnav{display:none}
+.fbar{display:flex;gap:10px;align-items:center;margin:0 0 12px}.fbar b{font-size:16px}
+.pcard[data-folder],tr[data-folder]{cursor:pointer}
+.pcard[data-folder]:hover{border-color:var(--accent)}
+tr[data-folder]:hover{background:color-mix(in srgb,var(--line) 35%,var(--card))}
+</style>
+<style>.lottie-animation-container{width:var(--lottie-animation-container-width);height:var(--lottie-animation-container-height);background-color:var(--lottie-animation-container-background-color);overflow:hidden;margin:var(--lottie-animation-margin)}.lottie-animation-container svg{transform:scale(var(--lottie-animation-scale))}</style><style>.lottie-animation-container{width:var(--lottie-animation-container-width);height:var(--lottie-animation-container-height);background-color:var(--lottie-animation-container-background-color);overflow:hidden;margin:var(--lottie-animation-margin)}.lottie-animation-container svg{transform:scale(var(--lottie-animation-scale))}</style></head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand">
+      <img class="logo" src="./Decorative calligraphy Paper catalogue_files/dar-alkhatat-logo.png" width="499" height="256" alt="دار الخطاط — Dar Alkhatat">
+      <div>
+        <h1 data-t="title">Decorative calligraphy Paper catalogue</h1>
+        <p class="sub" data-t="sub">Choose how many sheets or packs of 100 you want, then send me the order code.</p>
+      </div>
+    </div>
+    <label><span data-t="language">Language</span>
+      <select id="lang" aria-label="Language">
+        <option value="en">English</option>
+        <option value="tr">Türkçe</option>
+        <option value="ar">العربية</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="filters">
+    <label><span data-t="stock">Paper type</span><select id="fStock"><option value="">All</option><option value="cream">German Cream paper (Suitable for scraping)</option><option value="stucco">Deluxe italian paper</option><option value="matte">Matte Coated</option></select></label>
+    <label><span data-t="size">Size</span><select id="fSize"><option value="">All</option><option value="A5 – 14.8 x 21 cm">A5 – 14.8 x 21 cm</option><option value="A4 – 21 x 29.7 cm">A4 – 21 x 29.7 cm</option><option value="A3 – 29.7 x 42 cm">A3 – 29.7 x 42 cm</option><option value="10x10 cm">10x10 cm</option><option value="21x6 cm">21x6 cm</option><option value="21.5x6 cm">21.5x6 cm</option><option value="45.7x18.7 cm">45.7x18.7 cm</option></select></label>
+    <label><span data-t="sides">Sides</span><select id="fSides"><option value="">All</option><option value="one">One sided</option><option value="two">Two sided</option></select></label>
+    <label><span data-t="fold">Folding</span><select id="fFold"><option value="">All</option><option value="yes">Folded</option><option value="no">Not folded</option></select></label>
+    <label><span data-t="availability">Availability</span><select id="fAv"><option value="">All</option><option value="in">In stock</option><option value="low">Low stock</option><option value="out">Out of stock</option></select></label>
+    <button class="ghost" id="fClear" data-t="clearFilters">Clear filters</button>
+    <span class="count" id="count">6 items</span>
+    <span class="views"><button class="ghost on" id="vCards" data-t="viewCards">Cards</button><button class="ghost" id="vTable" data-t="viewTable">Table</button><label class="nogrp"><input type="checkbox" id="noGroups"><span data-t="noGroups">Disable groups</span></label></span>
+  </div>
+
+  <div class="fbar" id="fbar" style="display:none"></div>
+  <div class="scroll" id="tbl" style="display: none;">
+    <table>
+      <thead><tr>
+        <th data-t="picture">Picture</th><th data-t="paper">Paper</th><th data-t="stock">Paper type</th><th data-t="size">Size</th>
+        <th data-t="sides">Sides</th><th data-t="fold">Folding</th><th data-t="gsm">GSM</th><th data-t="availability">Availability</th><th data-t="addToCart">Add to cart</th>
+      </tr></thead>
+      <tbody id="rows"><tr data-folder="g4"><td><img class="pic" src="./Decorative calligraphy Paper catalogue_files/زخرفة المصحف A4 رفيع.jpg" referrerpolicy="no-referrer" data-alts="[&quot;https://drive.google.com/thumbnail?id=1L-4WfmLltLea3WONmYWDBDRywog7p-49&amp;sz=w400&quot;,&quot;https://lh3.googleusercontent.com/d/1L-4WfmLltLea3WONmYWDBDRywog7p-49=w400&quot;,&quot;https://drive.google.com/uc?export=view&amp;id=1L-4WfmLltLea3WONmYWDBDRywog7p-49&quot;]" onerror="imgFail(this)" alt="A3"></td><td>A3<br><small style="color:var(--mute)">Papers: 5</small></td>
+      <td>Matte Coated</td><td dir="ltr" style="text-align:start">A3 – 29.7 x 42 cm</td>
+      <td>One sided</td><td>Not folded</td><td>200</td><td><span class="in">● In stock</span></td>
+      <td><button class="add" type="button">Open folder ›</button></td></tr><tr data-folder="g1"><td><img class="pic" src="./Decorative calligraphy Paper catalogue_files/اطار وحدات زواية.jpg" referrerpolicy="no-referrer" data-alts="[&quot;https://drive.google.com/thumbnail?id=1AGNwqLqql3jcs5FI8oNoeUlqlQC7VM3r&amp;sz=w400&quot;,&quot;https://lh3.googleusercontent.com/d/1AGNwqLqql3jcs5FI8oNoeUlqlQC7VM3r=w400&quot;,&quot;https://drive.google.com/uc?export=view&amp;id=1AGNwqLqql3jcs5FI8oNoeUlqlQC7VM3r&quot;]" onerror="imgFail(this)" alt="A4"></td><td>A4<br><small style="color:var(--mute)">Papers: 12</small></td>
+      <td>Matte Coated, Deluxe italian paper</td><td dir="ltr" style="text-align:start">A4 – 21 x 29.7 cm</td>
+      <td>One sided</td><td>Not folded</td><td>200</td><td><span class="in">● In stock</span></td>
+      <td><button class="add" type="button">Open folder ›</button></td></tr><tr data-folder="g2"><td><img class="pic" src="./Decorative calligraphy Paper catalogue_files/زخرفة المصحف A5 سميك flat.jpg" referrerpolicy="no-referrer" data-alts="[&quot;https://drive.google.com/thumbnail?id=1L3OpfdijTZXh0p7VSf7cvqorQQed8EEl&amp;sz=w400&quot;,&quot;https://lh3.googleusercontent.com/d/1L3OpfdijTZXh0p7VSf7cvqorQQed8EEl=w400&quot;,&quot;https://drive.google.com/uc?export=view&amp;id=1L3OpfdijTZXh0p7VSf7cvqorQQed8EEl&quot;]" onerror="imgFail(this)" alt="A5"></td><td>A5<br><small style="color:var(--mute)">Papers: 21</small></td>
+      <td>Matte Coated</td><td dir="ltr" style="text-align:start">A5 – 14.8 x 21 cm</td>
+      <td>One sided</td><td>Not folded</td><td>200</td><td><span class="in">● In stock</span></td>
+      <td><button class="add" type="button">Open folder ›</button></td></tr><tr data-folder="g3"><td><img class="pic" src="./Decorative calligraphy Paper catalogue_files/ترويسة دريس 1 ارضية flat.jpg" referrerpolicy="no-referrer" data-alts="[&quot;https://drive.google.com/thumbnail?id=1qdXHulV2Vqj7YbI6lu51YY8TmBuSm5J4&amp;sz=w400&quot;,&quot;https://lh3.googleusercontent.com/d/1qdXHulV2Vqj7YbI6lu51YY8TmBuSm5J4=w400&quot;,&quot;https://drive.google.com/uc?export=view&amp;id=1qdXHulV2Vqj7YbI6lu51YY8TmBuSm5J4&quot;]" onerror="imgFail(this)" alt="Diveders"></td><td>Diveders<br><small style="color:var(--mute)">Papers: 6</small></td>
+      <td>Matte Coated</td><td dir="ltr" style="text-align:start">21x6 cm, 21.5x6 cm</td>
+      <td>One sided</td><td>Not folded</td><td>200</td><td><span class="in">● In stock</span></td>
+      <td><button class="add" type="button">Open folder ›</button></td></tr><tr data-folder="g5"><td><img class="pic" src="./Decorative calligraphy Paper catalogue_files/إطار زخرفة مربع1.jpg" referrerpolicy="no-referrer" data-alts="[&quot;https://drive.google.com/thumbnail?id=1gTPvgp4QofqkqcgqACHC3IBuqEouOD5F&amp;sz=w400&quot;,&quot;https://lh3.googleusercontent.com/d/1gTPvgp4QofqkqcgqACHC3IBuqEouOD5F=w400&quot;,&quot;https://drive.google.com/uc?export=view&amp;id=1gTPvgp4QofqkqcgqACHC3IBuqEouOD5F&quot;]" onerror="imgFail(this)" alt="Squares"></td><td>Squares<br><small style="color:var(--mute)">Papers: 4</small></td>
+      <td>Matte Coated</td><td dir="ltr" style="text-align:start">10x10 cm</td>
+      <td>One sided</td><td>Not folded</td><td>200</td><td><span class="in">● In stock</span></td>
+      <td><button class="add" type="button">Open folder ›</button></td></tr><tr data-folder="g6"><td><img class="pic" src="./Decorative calligraphy Paper catalogue_files/موديل زخرفة المصحف طولاني flat.jpg" referrerpolicy="no-referrer" data-alts="[&quot;https://drive.google.com/thumbnail?id=1o5TssFFJcrTqYEspSaosHqFGcdTgSm-S&amp;sz=w400&quot;,&quot;https://lh3.googleusercontent.com/d/1o5TssFFJcrTqYEspSaosHqFGcdTgSm-S=w400&quot;,&quot;https://drive.google.com/uc?export=view&amp;id=1o5TssFFJcrTqYEspSaosHqFGcdTgSm-S&quot;]" onerror="imgFail(this)" alt="Tall  Papers"></td><td>Tall  Papers<br><small style="color:var(--mute)">Papers: 2</small></td>
+      <td>Matte Coated</td><td dir="ltr" style="text-align:start">45.7x18.7 cm</td>
+      <td>One sided</td><td>Not folded</td><td>200</td><td><span class="in">● In stock</span></td>
+      <td><button class="add" type="button">Open folder ›</button></td></tr></tbody>
+    </table>
+  </div>
+  <div class="cards" id="cards"><div class="pcard" data-folder="g4">
+      <img class="pic" src="./Decorative calligraphy Paper catalogue_files/زخرفة المصحف A4 رفيع(1).jpg" referrerpolicy="no-referrer" data-alts="[&quot;https://drive.google.com/thumbnail?id=1L-4WfmLltLea3WONmYWDBDRywog7p-49&amp;sz=w600&quot;,&quot;https://lh3.googleusercontent.com/d/1L-4WfmLltLea3WONmYWDBDRywog7p-49=w600&quot;,&quot;https://drive.google.com/uc?export=view&amp;id=1L-4WfmLltLea3WONmYWDBDRywog7p-49&quot;]" onerror="imgFail(this)" alt="A3">
+      <div class="pbody"><h3>A3</h3>
+        <div class="meta"><span>Papers</span><b>5</b><span>Paper type</span><b>Matte Coated</b><span>Size</span><b dir="ltr" style="text-align:start">A3 – 29.7 x 42 cm</b><span>Sides</span><b>One sided</b><span>Folding</span><b>Not folded</b><span>GSM</span><b>200</b></div>
+        <div><span class="in">● In stock</span></div>
+        <div class="buy"><button class="add" type="button">Open folder ›</button></div></div>
+    </div><div class="pcard" data-folder="g1">
+      <img class="pic" src="./Decorative calligraphy Paper catalogue_files/اطار وحدات زواية(1).jpg" referrerpolicy="no-referrer" data-alts="[&quot;https://drive.google.com/thumbnail?id=1AGNwqLqql3jcs5FI8oNoeUlqlQC7VM3r&amp;sz=w600&quot;,&quot;https://lh3.googleusercontent.com/d/1AGNwqLqql3jcs5FI8oNoeUlqlQC7VM3r=w600&quot;,&quot;https://drive.google.com/uc?export=view&amp;id=1AGNwqLqql3jcs5FI8oNoeUlqlQC7VM3r&quot;]" onerror="imgFail(this)" alt="A4">
+      <div class="pbody"><h3>A4</h3>
+        <div class="meta"><span>Papers</span><b>12</b><span>Paper type</span><b>Matte Coated, Deluxe italian paper</b><span>Size</span><b dir="ltr" style="text-align:start">A4 – 21 x 29.7 cm</b><span>Sides</span><b>One sided</b><span>Folding</span><b>Not folded</b><span>GSM</span><b>200</b></div>
+        <div><span class="in">● In stock</span></div>
+        <div class="buy"><button class="add" type="button">Open folder ›</button></div></div>
+    </div><div class="pcard" data-folder="g2">
+      <img class="pic" src="./Decorative calligraphy Paper catalogue_files/زخرفة المصحف A5 سميك flat(1).jpg" referrerpolicy="no-referrer" data-alts="[&quot;https://drive.google.com/thumbnail?id=1L3OpfdijTZXh0p7VSf7cvqorQQed8EEl&amp;sz=w600&quot;,&quot;https://lh3.googleusercontent.com/d/1L3OpfdijTZXh0p7VSf7cvqorQQed8EEl=w600&quot;,&quot;https://drive.google.com/uc?export=view&amp;id=1L3OpfdijTZXh0p7VSf7cvqorQQed8EEl&quot;]" onerror="imgFail(this)" alt="A5">
+      <div class="pbody"><h3>A5</h3>
+        <div class="meta"><span>Papers</span><b>21</b><span>Paper type</span><b>Matte Coated</b><span>Size</span><b dir="ltr" style="text-align:start">A5 – 14.8 x 21 cm</b><span>Sides</span><b>One sided</b><span>Folding</span><b>Not folded</b><span>GSM</span><b>200</b></div>
+        <div><span class="in">● In stock</span></div>
+        <div class="buy"><button class="add" type="button">Open folder ›</button></div></div>
+    </div><div class="pcard" data-folder="g3">
+      <img class="pic" src="./Decorative calligraphy Paper catalogue_files/ترويسة دريس 1 ارضية flat(1).jpg" referrerpolicy="no-referrer" data-alts="[&quot;https://drive.google.com/thumbnail?id=1qdXHulV2Vqj7YbI6lu51YY8TmBuSm5J4&amp;sz=w600&quot;,&quot;https://lh3.googleusercontent.com/d/1qdXHulV2Vqj7YbI6lu51YY8TmBuSm5J4=w600&quot;,&quot;https://drive.google.com/uc?export=view&amp;id=1qdXHulV2Vqj7YbI6lu51YY8TmBuSm5J4&quot;]" onerror="imgFail(this)" alt="Diveders">
+      <div class="pbody"><h3>Diveders</h3>
+        <div class="meta"><span>Papers</span><b>6</b><span>Paper type</span><b>Matte Coated</b><span>Size</span><b dir="ltr" style="text-align:start">21x6 cm, 21.5x6 cm</b><span>Sides</span><b>One sided</b><span>Folding</span><b>Not folded</b><span>GSM</span><b>200</b></div>
+        <div><span class="in">● In stock</span></div>
+        <div class="buy"><button class="add" type="button">Open folder ›</button></div></div>
+    </div><div class="pcard" data-folder="g5">
+      <img class="pic" src="./Decorative calligraphy Paper catalogue_files/إطار زخرفة مربع1(1).jpg" referrerpolicy="no-referrer" data-alts="[&quot;https://drive.google.com/thumbnail?id=1gTPvgp4QofqkqcgqACHC3IBuqEouOD5F&amp;sz=w600&quot;,&quot;https://lh3.googleusercontent.com/d/1gTPvgp4QofqkqcgqACHC3IBuqEouOD5F=w600&quot;,&quot;https://drive.google.com/uc?export=view&amp;id=1gTPvgp4QofqkqcgqACHC3IBuqEouOD5F&quot;]" onerror="imgFail(this)" alt="Squares">
+      <div class="pbody"><h3>Squares</h3>
+        <div class="meta"><span>Papers</span><b>4</b><span>Paper type</span><b>Matte Coated</b><span>Size</span><b dir="ltr" style="text-align:start">10x10 cm</b><span>Sides</span><b>One sided</b><span>Folding</span><b>Not folded</b><span>GSM</span><b>200</b></div>
+        <div><span class="in">● In stock</span></div>
+        <div class="buy"><button class="add" type="button">Open folder ›</button></div></div>
+    </div><div class="pcard" data-folder="g6">
+      <img class="pic" src="./Decorative calligraphy Paper catalogue_files/موديل زخرفة المصحف طولاني flat(1).jpg" referrerpolicy="no-referrer" data-alts="[&quot;https://drive.google.com/thumbnail?id=1o5TssFFJcrTqYEspSaosHqFGcdTgSm-S&amp;sz=w600&quot;,&quot;https://lh3.googleusercontent.com/d/1o5TssFFJcrTqYEspSaosHqFGcdTgSm-S=w600&quot;,&quot;https://drive.google.com/uc?export=view&amp;id=1o5TssFFJcrTqYEspSaosHqFGcdTgSm-S&quot;]" onerror="imgFail(this)" alt="Tall  Papers">
+      <div class="pbody"><h3>Tall  Papers</h3>
+        <div class="meta"><span>Papers</span><b>2</b><span>Paper type</span><b>Matte Coated</b><span>Size</span><b dir="ltr" style="text-align:start">45.7x18.7 cm</b><span>Sides</span><b>One sided</b><span>Folding</span><b>Not folded</b><span>GSM</span><b>200</b></div>
+        <div><span class="in">● In stock</span></div>
+        <div class="buy"><button class="add" type="button">Open folder ›</button></div></div>
+    </div></div>
+  <div class="pager" id="pager"></div>
+
+  <h2 data-t="cart">Your cart</h2>
+  <div class="order">
+    <div id="cartList"><div class="empty">Your cart is empty.</div></div>
+    <div class="bar"><strong data-t="orderCode">Order code</strong><button class="ghost" id="copy">Copy code</button><button class="ghost" id="clear" data-t="clearCart">Clear cart</button></div>
+    <textarea id="code" readonly="" dir="ltr"></textarea>
+  </div>
+</div>
+
+<div id="lb" role="dialog" aria-modal="true">
+  <button class="lbnav prev" id="lbPrev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+  <img id="lbImg" alt="" referrerpolicy="no-referrer" onerror="imgFail(this)"><span id="lbCap"></span><span id="lbCount"></span><a id="lbOpen" target="_blank" rel="noopener"></a>
+  <button class="lbnav next" id="lbNext" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+</div>
+
+<script>
+/* =====================================================================
+   EDIT YOUR CATALOGUE HERE
+   One block per paper type. To add a type, copy a block and change it.
+   id            short unique code (must match the id in your price file)
+   name          a plain text name, OR { en:'', tr:'', ar:'' } for 3 languages
+   size          written size, e.g. '21 x 29.7 cm'
+   format        'A5', 'A4', 'A3' (or any other label). Optional: use "" if the paper
+                 has only a written size. The price is then found by the size without spaces.
+   sides         'one' (one sided) or 'two' (two sided)
+   stock         paper type: 'cream' (German Cream), 'stucco' (Tintoretto Stucco),
+                 'matte' (Matte Coated). Add more in STOCKS below. Leave out if unknown.
+   folded        true if the paper is folded, false (or leave it out) if it is not
+   foldedSize    only for folded papers: the size after folding, e.g. foldedSize:"10.5 x 14.8 cm".
+                 For a folded paper, "size" above is then its unfolded (open) size.
+   group         optional: the id of a folder from GROUPS below, e.g. group:'gold'.
+                 The paper then sits inside that folder in the catalogue. (The catalogue
+                 editor manages this for you.)
+   gsm           paper weight
+   availability  'in' (in stock), 'low' (low stock) or 'out' (out of stock)
+   images        up to 5 photo links, e.g. images:['link1','link2'].
+                 With more than one, the photo changes every 4 seconds.
+                 (an empty list [] shows a "no photo" box)
+   ===================================================================== */
+const PAPERS = [
+  { id:"A5020", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1L3OpfdijTZXh0p7VSf7cvqorQQed8EEl/view?usp=sharing"] },
+  { id:"A5004", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1bi-CRwvAWPDAdP4jwJ-QVPJz_fNeIS0n/view?usp=sharing"] },
+  { id:"A5002", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1xBzIb1tCiS40qVRg9w5uVr7Yv6MLeH1b/view?usp=sharing"] },
+  { id:"A5003", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1GH_1fiDojaGSK5TOOSB2guHiLLVsREYg/view?usp=sharing"] },
+  { id:"A5021", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1G7bSgy1gRYqbnlFEaOw9oOOYVgAqPLS1/view?usp=sharing"] },
+  { id:"A5001", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1WjHNRdTgleSAWR1daS1H-9Oxo7gigwNl/view?usp=sharing"] },
+  { id:"A5009", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1oZkvs9wNptzePPaseJ_-Op8pp2sG91sp/view?usp=sharing"] },
+  { id:"A5007", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1ySWrm-FikjsSOQ9lQadLGLFGlybcCbh9/view?usp=sharing"] },
+  { id:"A5008", name:{ en:"Silver Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1a18s-ILH21c0N8va2Mo2DcL8Y0LKcQmz/view?usp=sharing"] },
+  { id:"A5005", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1nmzhtyh9VmAMWUQ2c_GdcPwAukwo9Jp_/view?usp=sharing"] },
+  { id:"A5006", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1W-Gp7VHllSOXCcLkd6GLwr_MRLFGvcEl/view?usp=sharing"] },
+  { id:"A5010", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1SNl2XKpVARiSk1dsHPs1bqUjuZlYEoGE/view?usp=sharing"] },
+  { id:"A5011", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1eLuKF26l5NGKiwZibFbXt8K2WYToZ5dm/view?usp=sharing"] },
+  { id:"A5012", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1j_dhYpUbcqyr1R_7E_RoZjETsRxWOt3n/view?usp=sharing"] },
+  { id:"A5015", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1U3T4eqkbrt19YDrg_e749qHm4cnBTTsc/view?usp=sharing"] },
+  { id:"A5016", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1dIDsjZdjD9SlG8rr_gp6Ku2GCOwHVXnn/view?usp=sharing"] },
+  { id:"A5013", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1AQEglpHnRZlOmxph2a9qBzR2iS7LLqDq/view?usp=sharing"] },
+  { id:"A5017", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1oWbLEDVNKRUwo35uardwUxkYoAjXuKvQ/view?usp=sharing"] },
+  { id:"A5014", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1tDmdNo1W1_Q0tNNFIkv2rZr5JET-QANi/view?usp=sharing"] },
+  { id:"A5018", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1gqIwIAE7K0UfShlqHoPqcR56bYDlyOfz/view?usp=sharing"] },
+  { id:"A5019", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"14.8 x 21 cm", format:"A5", sides:"one", stock:"matte", folded:false, group:"g2", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1lF2xlfDP3M-YqInUn6audEijorqMud9c/view?usp=sharing"] },
+  { id:"div001", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21x6 cm", format:"", sides:"one", stock:"matte", folded:false, group:"g3", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1qdXHulV2Vqj7YbI6lu51YY8TmBuSm5J4/view?usp=sharing"] },
+  { id:"div002", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21x6 cm", format:"", sides:"one", stock:"matte", folded:false, group:"g3", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1pGNDm4h-skNTXRdySwHbSrsTHtAF1Lh5/view?usp=sharing"] },
+  { id:"div003", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21.5x6 cm", format:"", sides:"one", stock:"matte", folded:false, group:"g3", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1HGFIAITdWNxA5WpiQhXAdCQ8OqLb918y/view?usp=sharing"] },
+  { id:"div004", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21.5x6 cm", format:"", sides:"one", stock:"matte", folded:false, group:"g3", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1Hk8xZRUY-MgOMr6iElVGIXATbCpz1lKh/view?usp=sharing"] },
+  { id:"div005", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21.5x6 cm", format:"", sides:"one", stock:"matte", folded:false, group:"g3", gsm:200, availability:"in", images:["https://drive.google.com/file/d/13mp0wMG538PSxhue7G_PODrSFoU7veB7/view?usp=sharing"] },
+  { id:"div006", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21.5x6 cm", format:"", sides:"one", stock:"matte", folded:false, group:"g3", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1toQWfmzSFUZiKv-Opv4DM7OqimSj2uyy/view?usp=sharing"] },
+  { id:"sqr001", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"10x10 cm", format:"", sides:"one", stock:"matte", folded:false, group:"g5", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1gTPvgp4QofqkqcgqACHC3IBuqEouOD5F/view?usp=sharing"] },
+  { id:"sqr002", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"10x10 cm", format:"", sides:"one", stock:"matte", folded:false, group:"g5", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1SjhtSTtcotx-s0YHuXaGQuIOWdnv_LoC/view?usp=sharing"] },
+  { id:"sqr003", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"10x10 cm", format:"", sides:"one", stock:"matte", folded:false, group:"g5", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1J0tPXIds_bW6oMCk1uQZYKQUm345Furq/view?usp=drive_link"] },
+  { id:"sqr004", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"10x10 cm", format:"", sides:"one", stock:"matte", folded:false, group:"g5", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1OKNSQ2xEAG1oX9bB9sDO_mYlm1TlQkKc/view?usp=sharing"] },
+  { id:"A3001", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"29.7 x 42 cm", format:"A3", sides:"one", stock:"matte", folded:false, group:"g4", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1L-4WfmLltLea3WONmYWDBDRywog7p-49/view?usp=sharing"] },
+  { id:"long001", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"45.7x18.7 cm", format:"", sides:"one", stock:"matte", folded:false, group:"g6", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1o5TssFFJcrTqYEspSaosHqFGcdTgSm-S/view?usp=drive_link"] },
+  { id:"long002", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"45.7x18.7 cm", format:"", sides:"one", stock:"matte", folded:false, group:"g6", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1tsy1Mi7QEZ8U5KhLw8J1G7XXjLynS0bC/view?usp=drive_link"] },
+  { id:"A4012", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1kN9ok8QLbkTIWepnJWyccO5EsNBlfC6i/view?usp=drive_link"] },
+  { id:"A4001", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1AGNwqLqql3jcs5FI8oNoeUlqlQC7VM3r/view?usp=sharing"] },
+  { id:"A4001t", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"stucco", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1AGNwqLqql3jcs5FI8oNoeUlqlQC7VM3r/view?usp=sharing"] },
+  { id:"A4004", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1G7bSgy1gRYqbnlFEaOw9oOOYVgAqPLS1/view?usp=drive_link"] },
+  { id:"A4002", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1WjHNRdTgleSAWR1daS1H-9Oxo7gigwNl/view?usp=drive_link"] },
+  { id:"A4003", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1oZkvs9wNptzePPaseJ_-Op8pp2sG91sp/view?usp=drive_link"] },
+  { id:"A4005", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1SNl2XKpVARiSk1dsHPs1bqUjuZlYEoGE/view?usp=drive_link"] },
+  { id:"A4006", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1eLuKF26l5NGKiwZibFbXt8K2WYToZ5dm/view?usp=drive_link"] },
+  { id:"A4007", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1j_dhYpUbcqyr1R_7E_RoZjETsRxWOt3n/view?usp=drive_link"] },
+  { id:"A4011", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/13I6S-fxYF2nFAwl1bGpOmPfPRr_93_Kp/view?usp=drive_link"] },
+  { id:"A4008", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1AQEglpHnRZlOmxph2a9qBzR2iS7LLqDq/view?usp=drive_link"] },
+  { id:"A4009", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1tDmdNo1W1_Q0tNNFIkv2rZr5JET-QANi/view?usp=drive_link"] },
+  { id:"A3002", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"29.7 x 42 cm", format:"A3", sides:"one", stock:"matte", folded:false, group:"g4", gsm:200, availability:"in", images:["https://drive.google.com/file/d/10TIoHDGN8vaSJyK3aGhi_qZ1Iv3qEEmd/view?usp=sharing"] },
+  { id:"A3003", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"29.7 x 42 cm", format:"A3", sides:"one", stock:"matte", folded:false, group:"g4", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1kN9ok8QLbkTIWepnJWyccO5EsNBlfC6i/view?usp=sharing"] },
+  { id:"A3004", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"29.7 x 42 cm", format:"A3", sides:"one", stock:"matte", folded:false, group:"g4", gsm:200, availability:"in", images:["https://drive.google.com/file/d/13I6S-fxYF2nFAwl1bGpOmPfPRr_93_Kp/view?usp=sharing"] },
+  { id:"A3005", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"29.7 x 42 cm", format:"A3", sides:"one", stock:"matte", folded:false, group:"g4", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1tilQhqEs71LwQH3dnj2nPTuOGSs3JlcW/view?usp=drive_link"] },
+  { id:"A4010", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1U3T4eqkbrt19YDrg_e749qHm4cnBTTsc/view?usp=drive_link"] },
+  { id:"A4013", name:{ en:"Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"21 x 29.7 cm", format:"A4", sides:"one", stock:"matte", folded:false, group:"g1", gsm:200, availability:"in", images:["https://drive.google.com/file/d/1tilQhqEs71LwQH3dnj2nPTuOGSs3JlcW/view?usp=drive_link"] },
+  { id:"Cir001", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"22x22 cm", format:"", sides:"one", stock:"matte", folded:false, gsm:200, availability:"in", images:[] },
+  { id:"Cir001mini", name:{ en:" Gold Decorative Paper", tr:"Tezhipli Hat Kâğıdı", ar:"ورق مزخرف مذهب" },
+    size:"32x32 cm", format:"", sides:"one", stock:"matte", folded:false, gsm:200, availability:"in", images:[] },
+  { id:"TZ01", name:{ tr:"Kitap" },
+    size:"book", format:"", sides:"one", folded:false, gsm:0, availability:"in", images:[] },
+];
+/* PAPER TYPES (stocks). Used for the "Paper type" filter. Add a line to add a new type. */
+const STOCKS = {
+  cream:  { en:'German Cream paper (Suitable for scraping)',      tr:'Alman Krem (Kazıma yapılabilir)',       ar:' ألماني كريمي (يحك و يمسح)' },
+  stucco: { en:'Deluxe italian paper', tr:'Lüks italyan kâğıt', ar:'ورق ايطالي فاخر' },
+  matte:  { en:'Matte Coated',      tr:'Mat Kuşe',         ar:'ورق مطلي مطفي' }
+};
+/* GROUPS = folders shown to customers. They always appear first in the catalogue, in the order
+   listed here (the catalogue editor lets you rearrange them). A folder looks like a paper card; clicking it opens the
+   papers inside. Leave it empty for no folders. The catalogue editor fills this in. Format:
+     gold: { en:'Gold', tr:'Altın', ar:'ذهبي', image:'https://...' },     (image is optional;
+   without it the folder shows the photo of the first paper inside) */
+const GROUPS = {
+  "g4": { en:"A3", tr:"A3", ar:"A3" },
+  "g1": { en:"A4", tr:"A4", ar:"A4" },
+  "g2": { en:"A5", tr:"A5", ar:"A5" },
+  "g3": { en:"Diveders", tr:"Ayrıcılar", ar:"فواصل" },
+  "g5": { en:"Squares", tr:"Kareler", ar:"مربعات" },
+  "g6": { en:"Tall  Papers", tr:"Uzun Kağıtlar", ar:"طولاني" },
+  "g7": { en:"Circles", tr:"Daireler", ar:"دوائر" },
+  "g8": { en:"Large Papers", tr:"Büyük Levhalar", ar:"لوحات كبيرة" },
+};
+/* LIVE AVAILABILITY (optional). Paste the link of a Google Sheet that is published as CSV and the catalogue
+   shows the availability from that sheet, so you can change it from your phone without touching this file.
+   The sheet needs a column "id" (like A5001) and a column "availability" (in / low / out). Other columns are ignored.
+   In Google Sheets: File > Share > Publish to web > choose "Comma-separated values (.csv)". The catalogue editor
+   can set this link for you. Leave it empty ('') to use only the availability written in PAPERS below. */
+const AVAILABILITY_URL = "";
+const MAX_PHOTOS = 5, SLIDE_MS = 4000, FADE_MS = 900;   // FADE_MS = how long the cross-fade takes
+const stockOf = p => { const x = STOCKS[p.stock]; return x ? (x[lang] || x.en) : ''; };
+/* name used for the price: the format, or the size without spaces when there is no format */
+const keyOf = p => p.format || String(p.size || '').replace(/[\s\/]+/g, '');
+const szTxt = p => [p.format, p.size].filter(Boolean).join(' – ');   // e.g. A4 – 21 x 29.7 cm
+const imgsOf = p => (Array.isArray(p.images) ? p.images : (p.image ? [p.image] : [])).filter(Boolean).slice(0, MAX_PHOTOS);
+/* ===================== END OF EDIT AREA ===================== */
+
+const T = {
+  en:{title:'Decorative calligraphy Paper catalogue',sub:'Choose how many sheets or packs of 100 you want, then send me the order code.',language:'Language',
+    picture:'Picture',stock:'Paper type',open:'Open folder',back:'Back to all',items:'{n} items',papersN:'Papers',szOpen:'Unfolded size',szFolded:'Folded size',paper:'Paper',size:'Size',format:'Format',sides:'Sides',gsm:'GSM',availability:'Availability',fold:'Folding',folded:'Folded',flat:'Not folded',addToCart:'Add to cart',
+    all:'All',clearFilters:'Clear filters',showing:'Showing {n} of {t} papers',none:'No paper matches these filters.',
+    one:'One sided',two:'Two sided',in:'In stock',low:'Low stock',out:'Out of stock',
+    addSheets:'Add sheets',addPack:'Add pack of 100',amount:'Amount',cart:'Your cart',empty:'Your cart is empty.',
+    orderCode:'Order code',copy:'Copy code',copied:'Copied',clearCart:'Clear cart',single:'single sheet',pack:'pack of 100',
+    openPhoto:'Open photo in new tab',enlarge:'Click to enlarge',noPhoto:'no photo',photoFail:'photo can’t load',viewCards:'Cards',viewTable:'Table',noGroups:'Disable groups',remove:'Remove',prev:'Previous',next:'Next',perPage:'Per page',prevPhoto:'Previous photo',nextPhoto:'Next photo'},
+  tr:{title:'Tezhipli hat kağıdı kataloğu',sub:'İstediğiniz yaprak veya 100’lük paket sayısını seçin, sonra sipariş kodunu bana gönderin.',language:'Dil',
+    picture:'Resim',stock:'Kağıt türü',open:'Klasörü aç',back:'Tümüne dön',items:'{n} öğe',papersN:'Kağıt sayısı',szOpen:'Açık boyut',szFolded:'Katlı boyut',paper:'Kağıt',size:'Boyut',format:'Format',sides:'Yüz',gsm:'Gramaj',availability:'Stok durumu',fold:'Katlama',folded:'Katlı',flat:'Katlanmamış',addToCart:'Sepete ekle',
+    all:'Tümü',clearFilters:'Filtreleri temizle',showing:'{t} kağıttan {n} tanesi gösteriliyor',none:'Bu filtrelere uyan kağıt yok.',
+    one:'Tek yüzlü',two:'Çift yüzlü',in:'Stokta',low:'Az stok',out:'Stokta yok',
+    addSheets:'Yaprak ekle',addPack:'100’lük paket ekle',amount:'Adet',cart:'Sepetiniz',empty:'Sepetiniz boş.',
+    orderCode:'Sipariş kodu',copy:'Kodu kopyala',copied:'Kopyalandı',clearCart:'Sepeti boşalt',single:'tek yaprak',pack:'100’lük paket',
+    openPhoto:'Resmi yeni sekmede aç',enlarge:'Büyütmek için tıklayın',noPhoto:'resim yok',photoFail:'resim yüklenemedi',viewCards:'Kartlar',viewTable:'Tablo',noGroups:'Grupları kapat',remove:'Kaldır',prev:'Önceki',next:'Sonraki',perPage:'Sayfa başına',prevPhoto:'Önceki resim',nextPhoto:'Sonraki resim'},
+  ar:{title:'كتالوج ورق خط مزخرف',sub:'اختر عدد الورقات أو عدد الحزم (100 ورقة)، ثم أرسل لي رمز الطلب.',language:'اللغة',
+    picture:'الصورة',stock:'نوع الورق',open:'فتح المجلد',back:'العودة إلى الكل',items:'{n} عنصر',papersN:'عدد أنواع الورق',szOpen:'المقاس مفتوحًا',szFolded:'المقاس مطويًا',paper:'الورق',size:'الحجم',format:'المقاس',sides:'الأوجه',gsm:'الوزن (غرام)',availability:'التوفر',fold:'الطوي',folded:'مطوي',flat:'غير مطوي',addToCart:'أضف إلى السلة',
+    all:'الكل',clearFilters:'مسح التصفية',showing:'عرض {n} من {t} نوع ورق',none:'لا يوجد ورق يطابق هذه التصفية.',
+    one:'وجه واحد',two:'وجهان',in:'متوفر',low:'كمية قليلة',out:'غير متوفر',
+    addSheets:'أضف ورقات',addPack:'أضف حزمة 100',amount:'الكمية',cart:'سلتك',empty:'السلة فارغة.',
+    orderCode:'رمز الطلب',copy:'نسخ الرمز',copied:'تم النسخ',clearCart:'إفراغ السلة',single:'ورقة واحدة',pack:'حزمة 100',
+    openPhoto:'فتح الصورة في تبويب جديد',enlarge:'انقر للتكبير',noPhoto:'لا توجد صورة',photoFail:'تعذّر تحميل الصورة',viewCards:'بطاقات',viewTable:'جدول',noGroups:'تعطيل المجموعات',remove:'إزالة',prev:'السابق',next:'التالي',perPage:'لكل صفحة',prevPhoto:'الصورة السابقة',nextPhoto:'الصورة التالية'}
+};
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const CART_KEY = 'tezhipCart.v3', LANG_KEY = 'tezhipLang';
+let lang = 'en', cart = [];
+try { lang = localStorage.getItem(LANG_KEY) || ((navigator.language || 'en').slice(0, 2)); } catch (e) {}
+if (!T[lang]) lang = 'en';
+try { cart = JSON.parse(localStorage.getItem(CART_KEY)) || []; } catch (e) {}
+const saveCart = () => { try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch (e) {} };
+
+const t = k => T[lang][k] || T.en[k] || k;
+const nameOf = p => typeof p.name === 'string' ? p.name : (p.name[lang] || p.name.en || p.id);
+const find = id => PAPERS.find(p => p.id === id);
+/* Google Drive: a share link (or just the file id) is turned into a direct picture link.
+   The photo must be shared as "Anyone with the link". Other image links are used as they are. */
+const driveId = u => {
+  const x = String(u || '').trim();
+  const m = /(?:drive|docs)\.google\.com.*?(?:\/d\/|[?&]id=)([\w-]{15,})/.exec(x) || /^([\w-]{25,})$/.exec(x);
+  return m ? m[1] : null;
+};
+const pic = (u, w) => { if (!u) return ''; const id = driveId(u); return id ? `https://drive.google.com/thumbnail?id=${id}&sz=w${w}` : u; };
+
+const blank = fail => 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="168" height="119"><rect width="168" height="119" fill="#e6dcc3"/><text x="84" y="64" font-size="12" text-anchor="middle" fill="#8a7a50" font-family="Georgia,Tahoma">' + esc(t(fail ? 'photoFail' : 'noPhoto')) + '</text></svg>');
+
+const picList = (u, w) => { if (!u) return []; const id = driveId(u); return id ? [`https://drive.google.com/thumbnail?id=${id}&sz=w${w}`, `https://lh3.googleusercontent.com/d/${id}=w${w}`, `https://drive.google.com/uc?export=view&id=${id}`] : [u]; };
+/* u can be one link or a list of links; with 2+ links the picture changes every 4 seconds (see tick) */
+function imgAttrs(u, w) {
+  const l = picList(u, w);
+  return l.length ? `src="${esc(l[0])}" referrerpolicy="no-referrer" data-alts="${esc(JSON.stringify(l))}" onerror="imgFail(this)"` : `src="${esc(blank())}"`;
+}
+/* several photos: same as imgAttrs for the first one, plus the list that the 4-second slideshow (tick) walks through */
+function picAttrs(arr, w) {
+  arr = (Array.isArray(arr) ? arr : [arr]).filter(Boolean);
+  return imgAttrs(arr[0], w) + (arr.length > 1 ? ` data-pics="${esc(JSON.stringify(arr))}" data-w="${w}" data-i="0"` : '');
+}
+/* tries each address in turn and calls done(workingUrl), or done(null) if none loads */
+function loadFirst(list, done) {
+  let n = 0;
+  (function next() {
+    if (n >= list.length) return done(null);
+    const im = new Image(); im.referrerPolicy = 'no-referrer';
+    im.onload = () => done(list[n]);
+    im.onerror = () => { n++; next(); };
+    im.src = list[n];
+  })();
+}
+/* the next photo is loaded in the background first, then faded in over the current one (no flash, no jump) */
+function tick() {
+  if (document.hidden) return;
+  document.querySelectorAll('img[data-pics]').forEach(el => {
+    if (el.dataset.busy) return;
+    const arr = JSON.parse(el.dataset.pics || '[]'), ov = el.parentNode.querySelector('.ov');
+    if (arr.length < 2 || !ov) return;
+    const i = ((+el.dataset.i || 0) + 1) % arr.length, l = picList(arr[i], +el.dataset.w || 400);
+    el.dataset.busy = 1;
+    loadFirst(l, url => {
+      if (!el.isConnected) return;
+      if (!url) { el.dataset.i = i; delete el.dataset.busy; return; }      // broken photo: skip it
+      ov.src = url;
+      (ov.decode ? ov.decode().catch(() => {}) : Promise.resolve()).then(() => {
+        ov.classList.add('show');
+        setTimeout(() => {
+          if (!el.isConnected) return;
+          el.dataset.i = i; el.dataset.n = Math.max(0, l.indexOf(url)); el.dataset.alts = JSON.stringify(l);
+          el.onerror = () => imgFail(el); el.src = url;
+          const done = () => { ov.style.transition = 'none'; ov.classList.remove('show'); void ov.offsetWidth; ov.style.transition = ''; delete el.dataset.busy; };
+          (el.decode ? el.decode().catch(() => {}) : Promise.resolve()).then(done);
+        }, FADE_MS + 60);
+      });
+    });
+  });
+}
+setInterval(tick, SLIDE_MS);
+function imgFail(el) {   // try the next Drive address, then show a "can't load" box
+  const l = JSON.parse(el.dataset.alts || '[]'), n = (+el.dataset.n || 0) + 1;
+  if (n < l.length) { el.dataset.n = n; el.src = l[n]; } else { el.onerror = null; el.src = blank(true); }
+}
+let lbPics = [], lbI = 0, lbTok = 0;
+function lbStep(d) {
+  if (lbPics.length < 2) return;
+  lbI = (lbI + d + lbPics.length) % lbPics.length; showLb();
+}
+function showLb() {
+  const el = $('lbImg'), l = picList(lbPics[lbI], 1600), my = ++lbTok;
+  el.classList.add('fade');
+  $('lbOpen').href = pic(lbPics[lbI], 1600);
+  $('lbCount').textContent = lbPics.length > 1 ? (lbI + 1) + ' / ' + lbPics.length : '';
+  $('lb').classList.toggle('single', lbPics.length < 2);
+  loadFirst(l, u => {
+    if (my !== lbTok) return;       // user already moved on to another photo
+    el.dataset.n = Math.max(0, l.indexOf(u)); el.dataset.alts = JSON.stringify(l);
+    el.src = u || blank(true); el.classList.remove('fade');
+  });
+  [1, -1].forEach(d => {            // warm up the neighbours so the arrows feel instant
+    const u = picList(lbPics[(lbI + d + lbPics.length) % lbPics.length], 1600)[0];
+    if (u) { const im = new Image(); im.referrerPolicy = 'no-referrer'; im.src = u; }
+  });
+}
+
+/* sizes: a folded paper shows both its unfolded size and its folded size */
+const fsz = p => (p.folded && p.foldedSize) ? p.foldedSize : '';
+const sizeRows = p => fsz(p)
+  ? `<span>${esc(t('szOpen'))}</span><b dir="ltr" style="text-align:start">${esc(szTxt(p))}</b><span>${esc(t('szFolded'))}</span><b dir="ltr" style="text-align:start">${esc(fsz(p))}</b>`
+  : `<span>${esc(t('size'))}</span><b dir="ltr" style="text-align:start">${esc(szTxt(p))}</b>`;
+/* folders (GROUPS) */
+let openGroup = '';
+const validGroup = p => !!GROUPS[p.group];
+const groupName = g => nameOf({ name: GROUPS[g], id: g });
+const inGroup = g => PAPERS.filter(p => p.group === g);
+const groupImgs = g => { const own = imgsOf({ image: (GROUPS[g] || {}).image }); if (own.length) return own; const m = inGroup(g).find(p => imgsOf(p).length); return m ? imgsOf(m) : []; };
+let view = 'cards';
+try { view = localStorage.getItem('tezhipView') || 'cards'; } catch (e) {}
+function setView(v) {
+  view = v; try { localStorage.setItem('tezhipView', v); } catch (e) {}
+  $('tbl').style.display = v === 'table' ? '' : 'none';
+  $('cards').style.display = v === 'cards' ? '' : 'none';
+  $('vCards').classList.toggle('on', v === 'cards'); $('vTable').classList.toggle('on', v === 'table');
+}
+/* checkbox: when ticked, folders (GROUPS) are switched off and every paper is listed flat */
+let noGroups = false;
+try { noGroups = localStorage.getItem('tezhipNoGroups') === '1'; } catch (e) {}
+$('noGroups').checked = noGroups;
+$('noGroups').onchange = e => {
+  noGroups = e.target.checked; try { localStorage.setItem('tezhipNoGroups', noGroups ? '1' : '0'); } catch (x) {}
+  openGroup = ''; page = 1; renderRows();
+};
+$('vCards').onclick = () => setView('cards');
+$('vTable').onclick = () => setView('table');
+
+function picTag(p, w) {
+  const arr = imgsOf(p);
+  const img = `<img class="pic${arr.length ? ' has' : ''}" ${picAttrs(arr, w)} alt="${esc(nameOf(p))}"${arr.length ? ` title="${esc(t('enlarge'))}"` : ''}>`;
+  return arr.length > 1 ? `<span class="slide">${img}<img class="ov" alt="" aria-hidden="true" referrerpolicy="no-referrer"></span>` : img;
+}
+/* A folder shows the same specs as a paper. Its values come from the papers inside it; when they differ
+   all the different values are listed with commas, e.g.  Size: 50x70 cm, 10x10 cm  */
+const uniq = a => [...new Set(a.filter(x => x !== '' && x !== undefined && x !== null))];
+const vlist = a => a.length ? a.join(', ') : '—';
+function folderSpecs(g) {
+  const ps = inGroup(g);
+  return {
+    stock: uniq(ps.map(p => stockOf(p))), size: uniq(ps.map(p => szTxt(p))), fsize: uniq(ps.map(p => fsz(p))),
+    sides: uniq(ps.map(p => t(p.sides))), fold: uniq(ps.map(p => t(p.folded ? 'folded' : 'flat'))),
+    gsm: uniq(ps.map(p => p.gsm)).sort((a, b) => a - b), av: uniq(ps.map(p => p.availability)),
+  };
+}
+const avSpans = av => av.map(a => `<span class="${esc(a)}">● ${esc(t(a))}</span>`).join(' ');
+function folderPic(g, w) {      // same picture box as a paper, but it opens the folder (no enlarge)
+  return picTag({ id: g, name: GROUPS[g], images: groupImgs(g) }, w).replace('pic has', 'pic').replace(/ title="[^"]*"/, '');
+}
+function folderCard(g) {
+  const f = folderSpecs(g);
+  return `<div class="pcard" data-folder="${esc(g)}">
+      ${folderPic(g, 600)}
+      <div class="pbody"><h3>${esc(groupName(g))}</h3>
+        <div class="meta"><span>${esc(t('papersN'))}</span><b>${inGroup(g).length}</b><span>${esc(t('stock'))}</span><b>${esc(vlist(f.stock))}</b><span>${esc(t('size'))}</span><b dir="ltr" style="text-align:start">${esc(vlist(f.size))}</b>${f.fsize.length ? `<span>${esc(t('szFolded'))}</span><b dir="ltr" style="text-align:start">${esc(vlist(f.fsize))}</b>` : ''}<span>${esc(t('sides'))}</span><b>${esc(vlist(f.sides))}</b><span>${esc(t('fold'))}</span><b>${esc(vlist(f.fold))}</b><span>${esc(t('gsm'))}</span><b>${esc(vlist(f.gsm))}</b></div>
+        <div>${avSpans(f.av)}</div>
+        <div class="buy"><button class="add" type="button">${esc(t('open'))} ›</button></div></div>
+    </div>`;
+}
+function paperCard(p) {
+  {
+    const off = p.availability === 'out' ? ' disabled' : '';
+    return `<div class="pcard${p.availability === 'out' ? ' unavail' : ''}" data-id="${esc(p.id)}">
+      ${picTag(p, 600)}
+      <div class="pbody"><h3>${esc(nameOf(p))}</h3>
+        <div class="meta"><span>${esc(t('stock'))}</span><b>${esc(stockOf(p) || '—')}</b>${sizeRows(p)}<span>${esc(t('sides'))}</span><b>${esc(t(p.sides))}</b><span>${esc(t('fold'))}</span><b>${esc(t(p.folded ? 'folded' : 'flat'))}</b><span>${esc(t('gsm'))}</span><b>${esc(p.gsm)}</b></div>
+        <div class="${p.availability}">● ${esc(t(p.availability))}</div>
+        <div class="buy"><input class="qty" type="number" min="1" value="1" aria-label="${esc(t('amount'))}">
+          <button class="add" data-m="S"${off}>${esc(t('addSheets'))}</button>
+          <button class="add" data-m="P"${off}>${esc(t('addPack'))}</button></div></div>
+    </div>`;
+  }
+}
+function renderCards(list) {
+  $('cards').innerHTML = list.length ? list.map(e => e.g ? folderCard(e.g) : paperCard(e.p)).join('') : `<div class="empty">${esc(t('none'))}</div>`;
+}
+
+/* filters */
+const filt = { stock: '', format: '', size: '', sides: '', fold: '', av: '' };
+function fillSelect(el, opts, cur) {
+  el.innerHTML = `<option value="">${esc(t('all'))}</option>` + opts.map(([v, l]) => `<option value="${esc(v)}"${v === cur ? ' selected' : ''}>${esc(l)}</option>`).join('');
+}
+function renderFilters() {
+  const order = ['A6', 'A5', 'A4', 'A3', 'A2', 'A1', 'A0'];
+  const area = s => (String(s).match(/\d+(?:[.,]\d+)?/g) || []).slice(0, 2).reduce((x, y) => x * parseFloat(y.replace(',', '.')), 1) || 0;
+  const rank = f => { const i = order.indexOf(f); return i < 0 ? 99 : i; };
+  const pairs = [...new Map(PAPERS.map(p => [szTxt(p), p])).values()]
+    .sort((a, b) => rank(a.format) - rank(b.format) || area(a.size) - area(b.size) || szTxt(a).localeCompare(szTxt(b)));
+  fillSelect($('fStock'), Object.keys(STOCKS).map(k => [k, stockOf({ stock: k })]), filt.stock);
+  fillSelect($('fSize'), pairs.map(p => [szTxt(p), szTxt(p)]), filt.size);
+  fillSelect($('fSides'), [['one', t('one')], ['two', t('two')]], filt.sides);
+  fillSelect($('fFold'), [['yes', t('folded')], ['no', t('flat')]], filt.fold);
+  fillSelect($('fAv'), [['in', t('in')], ['low', t('low')], ['out', t('out')]], filt.av);
+}
+$('fStock').onchange = e => { filt.stock = e.target.value; page = 1; renderRows(); };
+$('fSize').onchange = e => { filt.size = e.target.value; page = 1; renderRows(); };
+$('fSides').onchange = e => { filt.sides = e.target.value; page = 1; renderRows(); };
+$('fFold').onchange = e => { filt.fold = e.target.value; page = 1; renderRows(); };
+$('fAv').onchange = e => { filt.av = e.target.value; page = 1; renderRows(); };
+$('fClear').onclick = () => { filt.stock = filt.format = filt.sides = filt.av = filt.size = filt.fold = ''; openGroup = ''; page = 1; renderFilters(); renderRows(); };
+
+/* pages: the catalogue shows a limited number of papers per page */
+const PER_OPTIONS = [6, 12, 24, 48];
+let page = 1, perPage = 12, printAll = false;
+try { const v = +localStorage.getItem('tezhipPerPage'); if (PER_OPTIONS.includes(v)) perPage = v; } catch (e) {}
+function renderPager(total) {
+  const pages = Math.max(1, Math.ceil(total / perPage));
+  if (total <= PER_OPTIONS[0]) { $('pager').innerHTML = ''; return; }
+  const nums = [];
+  for (let i = 1; i <= pages; i++) { if (i === 1 || i === pages || Math.abs(i - page) <= 1) nums.push(i); else if (nums[nums.length - 1] !== '…') nums.push('…'); }
+  $('pager').innerHTML = (pages > 1 ? `<button class="ghost" data-pg="${page - 1}"${page <= 1 ? ' disabled' : ''}>‹ ${esc(t('prev'))}</button>` +
+    nums.map(n => n === '…' ? '<span class="dots">…</span>' : `<button class="ghost${n === page ? ' on' : ''}" data-pg="${n}">${n}</button>`).join('') +
+    `<button class="ghost" data-pg="${page + 1}"${page >= pages ? ' disabled' : ''}>${esc(t('next'))} ›</button>` : '') +
+    `<label>${esc(t('perPage'))} <select id="perPage">${PER_OPTIONS.map(n => `<option${n === perPage ? ' selected' : ''}>${n}</option>`).join('')}</select></label>`;
+}
+$('pager').addEventListener('click', e => {
+  const g = e.target.dataset.pg; if (g === undefined) return;
+  page = +g; renderRows(); document.querySelector('.filters').scrollIntoView({ behavior: 'smooth' });
+});
+$('pager').addEventListener('change', e => {
+  if (e.target.id !== 'perPage') return;
+  perPage = +e.target.value; page = 1; try { localStorage.setItem('tezhipPerPage', perPage); } catch (x) {}
+  renderRows();
+});
+window.addEventListener('beforeprint', () => { printAll = true; renderRows(); });
+window.addEventListener('afterprint', () => { printAll = false; renderRows(); });
+
+function renderRows() {
+  if (noGroups || (openGroup && !GROUPS[openGroup])) openGroup = '';
+  const matches = PAPERS.filter(p => (!filt.stock || p.stock === filt.stock) && (!filt.size || szTxt(p) === filt.size) && (!filt.sides || p.sides === filt.sides) && (!filt.fold || (filt.fold === 'yes') === !!p.folded) && (!filt.av || p.availability === filt.av));
+  const filtering = Object.values(filt).some(Boolean);
+  const browsing = !noGroups && !openGroup && !filtering && !printAll && PAPERS.some(validGroup);   // top level: folders + papers that are in no folder
+  let entries, total = PAPERS.length;
+  if (openGroup) { entries = matches.filter(p => p.group === openGroup).map(p => ({ p })); total = inGroup(openGroup).length; }
+  else if (browsing) {
+    /* folders always come first, in the order they are listed in GROUPS; then the papers that are in no folder */
+    entries = Object.keys(GROUPS).filter(g => inGroup(g).length).map(g => ({ g })).concat(PAPERS.filter(p => !validGroup(p)).map(p => ({ p })));
+  } else entries = matches.map(p => ({ p }));
+  $('fbar').style.display = openGroup ? '' : 'none';
+  $('fbar').innerHTML = openGroup ? `<button class="ghost" id="fBack" type="button">‹ ${esc(t('back'))}</button><b>${esc(groupName(openGroup))}</b>` : '';
+  const pages = Math.max(1, Math.ceil(entries.length / perPage)); if (page > pages) page = pages;
+  const list = printAll ? entries : entries.slice((page - 1) * perPage, page * perPage);
+  renderCards(list);
+  $('count').textContent = browsing ? t('items').replace('{n}', entries.length) : t('showing').replace('{n}', entries.length).replace('{t}', total);
+  renderPager(entries.length);
+  $('rows').innerHTML = list.length ? list.map(e => {
+    if (e.g) { const f = folderSpecs(e.g); return `<tr data-folder="${esc(e.g)}"><td>${folderPic(e.g, 400)}</td><td>${esc(groupName(e.g))}<br><small style="color:var(--mute)">${esc(t('papersN'))}: ${inGroup(e.g).length}</small></td>
+      <td>${esc(vlist(f.stock))}</td><td dir="ltr" style="text-align:start">${esc(vlist(f.size))}${f.fsize.length ? '<br><small style="color:var(--mute)">' + esc(t('szFolded')) + ': ' + esc(vlist(f.fsize)) + '</small>' : ''}</td>
+      <td>${esc(vlist(f.sides))}</td><td>${esc(vlist(f.fold))}</td><td>${esc(vlist(f.gsm))}</td><td>${avSpans(f.av)}</td>
+      <td><button class="add" type="button">${esc(t('open'))} ›</button></td></tr>`; }
+    const p = e.p, off = p.availability === 'out' ? ' disabled' : '';
+    return `<tr data-id="${esc(p.id)}"${p.availability === 'out' ? ' class="unavail"' : ''}>
+      <td>${picTag(p, 400)}</td>
+      <td>${esc(nameOf(p))}</td><td>${esc(stockOf(p) || '—')}</td><td dir="ltr" style="text-align:start">${esc(szTxt(p))}${fsz(p) ? '<br><small style="color:var(--mute)">' + esc(t('szFolded')) + ': ' + esc(fsz(p)) + '</small>' : ''}</td>
+      <td>${esc(t(p.sides))}</td><td>${esc(t(p.folded ? 'folded' : 'flat'))}</td><td>${esc(p.gsm)}</td>
+      <td class="${p.availability}">● ${esc(t(p.availability))}</td>
+      <td><div class="buy"><input class="qty" type="number" min="1" value="1" aria-label="${esc(t('amount'))}">
+        <button class="add" data-m="S"${off}>${esc(t('addSheets'))}</button>
+        <button class="add" data-m="P"${off}>${esc(t('addPack'))}</button></div></td>
+    </tr>`;
+  }).join('') : `<tr><td colspan="9" class="empty">${esc(t('none'))}</td></tr>`;
+}
+const openFolder = g => { openGroup = g; page = 1; renderRows(); document.querySelector('.filters').scrollIntoView({ behavior: 'smooth' }); };
+$('cards').addEventListener('click', e => { const f = e.target.closest('[data-folder]'); if (f) openFolder(f.dataset.folder); });
+$('rows').addEventListener('click', e => { const f = e.target.closest('[data-folder]'); if (f) openFolder(f.dataset.folder); });
+$('fbar').addEventListener('click', e => { if (e.target.id === 'fBack') { openGroup = ''; page = 1; renderRows(); } });
+
+const onPick = e => {
+  const tr = e.target.closest('[data-id]'); if (!tr) return;
+  const p = find(tr.dataset.id);
+  if (e.target.classList.contains('pic') && imgsOf(p).length) {
+    lbPics = imgsOf(p); lbI = Math.min(+e.target.dataset.i || 0, lbPics.length - 1);
+    showLb(); $('lbImg').alt = nameOf(p);
+    $('lbCap').textContent = nameOf(p) + (stockOf(p) ? ' · ' + stockOf(p) : '') + ' · ' + szTxt(p) + (fsz(p) ? ' (' + t('szFolded') + ': ' + fsz(p) + ')' : '') + (p.folded ? ' · ' + t('folded') : '') + ' · ' + p.gsm + ' gsm';
+    $('lbOpen').textContent = t('openPhoto'); $('lb').classList.add('on');
+  }
+  if (e.target.classList.contains('add')) {
+    const mode = e.target.dataset.m;
+    const qty = Math.max(1, parseInt(tr.querySelector('.qty').value) || 1);
+    const ex = cart.find(c => c.id === p.id && c.mode === mode);
+    if (ex) ex.qty += qty; else cart.push({ id: p.id, mode, qty });
+    saveCart(); renderCart();
+  }
+};
+$('rows').addEventListener('click', onPick); $('cards').addEventListener('click', onPick);
+$('lb').addEventListener('click', e => { if (!e.target.closest('.lbnav, #lbOpen')) $('lb').classList.remove('on'); });
+$('lbPrev').onclick = () => lbStep(-1);
+$('lbNext').onclick = () => lbStep(1);
+const isRtl = () => document.documentElement.dir === 'rtl';
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') $('lb').classList.remove('on');
+  if (!$('lb').classList.contains('on')) return;
+  if (e.key === 'ArrowRight') { e.preventDefault(); lbStep(isRtl() ? -1 : 1); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); lbStep(isRtl() ? 1 : -1); }
+});
+let swipeX = null;   // swipe left/right on a phone
+$('lb').addEventListener('touchstart', e => { swipeX = e.touches[0].clientX; }, { passive: true });
+$('lb').addEventListener('touchend', e => {
+  if (swipeX === null) return;
+  const dx = e.changedTouches[0].clientX - swipeX; swipeX = null;
+  if (Math.abs(dx) > 50) lbStep((dx < 0 ? 1 : -1) * (isRtl() ? -1 : 1));
+});
+
+function renderCart() {
+  cart = cart.filter(c => find(c.id));
+  $('cartList').innerHTML = cart.length ? cart.map((c, i) =>
+    `<div class="row"><span class="ci${find(c.id).availability === 'out' ? ' unavail' : ''}"><img class="cthumb" ${imgAttrs(imgsOf(find(c.id))[0], 200)} alt=""><span>${esc(nameOf(find(c.id)))} — ${c.qty} × ${esc(c.mode === 'P' ? t('pack') : t('single'))}${find(c.id).availability === 'out' ? ' (' + esc(t('out')) + ')' : ''}</span></span>
+     <button class="ghost" data-rm="${i}" aria-label="${esc(t('remove'))}">✕</button></div>`).join('')
+    : `<div class="empty">${esc(t('empty'))}</div>`;
+  const moves = cart.filter(c => find(c.id).availability !== 'out').map((c, i) => { const p = find(c.id); return `${i + 1}. ${c.id}${keyOf(p) ? ' ' + keyOf(p) + '/' + (p.sides === 'two' ? 2 : 1) : ''} ${c.mode}${c.qty}`; });
+  $('code').value = moves.length ? `[Order "Tezhip"] [Date "${new Date().toISOString().slice(0, 10)}"] ${moves.join(' ')} *` : '';
+}
+$('cartList').addEventListener('click', e => {
+  if (e.target.dataset.rm !== undefined) { cart.splice(+e.target.dataset.rm, 1); saveCart(); renderCart(); }
+});
+$('clear').onclick = () => { cart = []; saveCart(); renderCart(); };
+$('copy').onclick = async () => {
+  const v = $('code').value; if (!v) return;
+  try { await navigator.clipboard.writeText(v); } catch (e) { $('code').select(); document.execCommand('copy'); }
+  $('copy').textContent = t('copied'); setTimeout(() => $('copy').textContent = t('copy'), 1200);
+};
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.title = t('title');
+  $('lang').value = lang;
+  document.querySelectorAll('[data-t]').forEach(el => el.textContent = t(el.dataset.t));
+  $('copy').textContent = t('copy');
+  $('lbPrev').setAttribute('aria-label', t('prevPhoto')); $('lbNext').setAttribute('aria-label', t('nextPhoto'));
+  renderFilters(); renderRows(); renderCart(); setView(view);
+}
+$('lang').onchange = e => { lang = e.target.value; try { localStorage.setItem(LANG_KEY, lang); } catch (x) {} applyLang(); };
+/* ---------- live availability from a published Google Sheet ---------- */
+const AV_CACHE = 'tezhipAvailability.v1';
+const avWord = v => {
+  const x = String(v || '').trim().toLowerCase();
+  if (['in', 'in stock', 'available', 'var', 'stokta', 'stokta var', 'متوفر'].includes(x)) return 'in';
+  if (['low', 'low stock', 'limited', 'az', 'az stok', 'قليل'].includes(x)) return 'low';
+  if (['out', 'out of stock', 'sold out', 'yok', 'stokta yok', 'tükendi', 'غير متوفر', 'نفد'].includes(x)) return 'out';
+  return '';
+};
+function parseCsv(text) {                                  // handles "quoted, cells" and line breaks inside quotes
+  const rows = []; let row = [], cell = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (q) { if (ch === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += ch; }
+    else if (ch === '"') q = true;
+    else if (ch === ',') { row.push(cell); cell = ''; }
+    else if (ch === '\n' || ch === '\r') { if (ch === '\r' && text[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+    else cell += ch;
+  }
+  if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
+  return rows;
+}
+function availabilityFrom(text) {                          // CSV text -> { id: 'in' | 'low' | 'out' }
+  const rows = parseCsv(text.replace(/^\uFEFF/, '')).filter(r => r.some(c => c.trim() !== '')), out = {};
+  if (!rows.length) return out;
+  const head = rows[0].map(c => c.trim().toLowerCase());
+  let ci = head.indexOf('id'), ca = head.findIndex(h => /^(availability|stock|status|durum|stok)$/.test(h)), start = 1;
+  if (ci < 0) { ci = 0; start = avWord(rows[0][rows[0].length - 1]) ? 0 : 1; }
+  if (ca < 0) ca = rows[0].length - 1;
+  rows.slice(start).forEach(r => { const id = (r[ci] || '').trim(), a = avWord(r[ca]); if (id && a) out[id.toLowerCase()] = a; });
+  return out;
+}
+function applyAvailability(map) {                          // papers not in the sheet keep the value written in this file
+  let changed = false;
+  PAPERS.forEach(p => {
+    if (p.avFile === undefined) p.avFile = p.availability;
+    const a = map[String(p.id).toLowerCase()] || p.avFile;
+    if (a !== p.availability) { p.availability = a; changed = true; }
+  });
+  return changed;
+}
+function applyCachedAvailability() {                       // last known values, so the page does not flicker
+  if (!AVAILABILITY_URL) return;
+  try { const c = JSON.parse(localStorage.getItem(AV_CACHE)); if (c && c.url === AVAILABILITY_URL && c.map) applyAvailability(c.map); } catch (e) {}
+}
+async function loadAvailability() {
+  if (!AVAILABILITY_URL) return;
+  const redraw = () => { renderFilters(); renderRows(); renderCart(); };
+  const ctl = typeof AbortController === 'function' ? new AbortController() : null, timer = setTimeout(() => ctl && ctl.abort(), 8000);
+  try {
+    const r = await fetch(AVAILABILITY_URL, { cache: 'no-store', signal: ctl ? ctl.signal : undefined }); if (!r.ok) throw new Error(r.status);
+    const map = availabilityFrom(await r.text());
+    if (!Object.keys(map).length) throw new Error('unreadable');          // not a sheet we understand (for example a login page)
+    try { localStorage.setItem(AV_CACHE, JSON.stringify({ url: AVAILABILITY_URL, map })); } catch (e) {}
+    if (applyAvailability(map)) redraw();
+  } catch (e) {
+    /* no connection, too slow, or the sheet could not be read: use the availability written in this catalogue file */
+    try { localStorage.removeItem(AV_CACHE); } catch (x) {}
+    if (applyAvailability({})) redraw();
+  } finally { clearTimeout(timer); }
+}
+applyCachedAvailability();
+applyLang();
+loadAvailability();
+</script>
+
+
+<script async="" src="./Decorative calligraphy Paper catalogue_files/ar" data-netlify-deploy-id="6b12e3c4c746b9ed3a309e5f" data-netlify-site-id="6ab95640-a912-4bd3-bf51-8bde2291bfca" data-agent-runner-id="6b12e1bd0d2c4c2846698217"></script>
+</body></html>
